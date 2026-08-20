@@ -1,4 +1,4 @@
-# playground-series-s6e8 — Predicting Smartphone Addiction
+Predicting Smartphone Addiction
 
 [Русский](#русский) · [English](#english)
 
